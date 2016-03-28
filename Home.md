@@ -1,1 +1,1 @@
-ok
+The npm repo technically works, but shouldn't be used since it installs v0.3.0 to the user's machine. Best guess is to use (http://cs.stanford.edu/people/karpathy/convnetjs/build/convnet-min.js).
